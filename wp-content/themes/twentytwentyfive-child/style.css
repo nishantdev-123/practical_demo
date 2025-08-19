@@ -1,0 +1,52 @@
+/*
+Theme Name: Twenty Twenty-Five Child
+ Template: twentytwentyfive
+ Version: 1.0
+ Author: Nishant
+ Description: Child theme for Portfolio CPT and other customizations.
+ License: GNU General Public License v2 or later
+ License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+*/
+.portfolio-featured {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.portfolio-featured h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.portfolio-item {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  background: #fff;
+  transition: box-shadow 0.3s;
+}
+.portfolio-item:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.portfolio-item img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.project-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #0073aa;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.project-link:hover {
+  background: #005177;
+}
